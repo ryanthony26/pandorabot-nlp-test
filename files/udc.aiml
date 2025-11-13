@@ -174,4 +174,150 @@
     dataset, preprocessing, IndoBERT-Lite, training, evaluasi, atau implementasi.
   </template>
 </category>
+
+<category>
+  <pattern>APA ITU NLP</pattern>
+  <template>
+    NLP adalah bidang kecerdasan buatan yang berfokus pada pemrosesan dan pemahaman bahasa manusia oleh komputer,
+    seperti analisis sentimen, ekstraksi informasi, dan klasifikasi teks.
+  </template>
+</category>
+
+<category>
+  <pattern>APA BEDANYA BERT DAN INDOBERT</pattern>
+  <template>
+    BERT adalah model bahasa umum buatan Google untuk berbagai bahasa.
+    Sementara IndoBERT adalah versi BERT yang dilatih khusus menggunakan korpus Bahasa Indonesia,
+    sehingga lebih akurat untuk tugas NLP berbahasa Indonesia.
+  </template>
+</category>
+
+<category>
+  <pattern>APA KELEBIHAN INDOBERT LITE</pattern>
+  <template>
+    IndoBERT-Lite lebih cepat, lebih ringan, dan membutuhkan memori lebih kecil dibanding IndoBERT standar,
+    namun tetap memberikan performa yang sangat baik untuk klasifikasi teks.
+  </template>
+</category>
+
+<category>
+  <pattern>MENGAPA MENGGUNAKAN TRANSFORMER</pattern>
+  <template>
+    Transformer digunakan karena mampu memproses hubungan antar kata secara paralel,
+    lebih akurat memahami konteks kalimat panjang, dan menjadi fondasi model modern seperti BERT.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ITU TOKENIZER</pattern>
+  <template>
+    Tokenizer adalah proses memecah teks menjadi unit yang lebih kecil seperti kata atau subword
+    agar dapat diproses oleh model seperti IndoBERT-Lite.
+  </template>
+</category>
+
+<category>
+  <pattern>MENGAPA PERLU TOKENIZER SUBWORD</pattern>
+  <template>
+    Subword tokenizer mencegah masalah out-of-vocabulary dan memungkinkan model memahami kata yang belum pernah dilihat,
+    karena kata dipecah menjadi bagian lebih kecil.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ITU KLASIFIKASI SENTIMEN</pattern>
+  <template>
+    Klasifikasi sentimen adalah proses menentukan apakah suatu ulasan bernada positif, negatif, atau netral.
+    Ini digunakan untuk memahami opini pengguna terhadap aplikasi atau produk.
+  </template>
+</category>
+
+<category>
+  <pattern>APA KEUNTUNGAN ANALISIS SENTIMEN UNTUK ROBLOX</pattern>
+  <template>
+    Analisis sentimen membantu mengetahui kepuasan pengguna, menemukan masalah yang sering muncul,
+    serta memberikan wawasan bagi pengembang untuk meningkatkan kualitas aplikasi Roblox.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ITU FINE TUNING</pattern>
+  <template>
+    Fine-tuning adalah proses melatih ulang model pralatih seperti IndoBERT-Lite menggunakan dataset spesifik
+    agar model memahami konteks tugas yang dibutuhkan, seperti ulasan Roblox.
+  </template>
+</category>
+
+<category>
+  <pattern>MENGAPA PERLU FINE TUNING</pattern>
+  <template>
+    Model pralatih seperti IndoBERT-Lite belum memahami konteks spesifik ulasan pengguna Roblox,
+    sehingga fine-tuning diperlukan agar model belajar pola Bahasa Indonesia terkait aplikasi dan game.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ITU LEARNING RATE</pattern>
+  <template>
+    Learning rate adalah seberapa besar perubahan bobot model setiap kali pelatihan.
+    Nilai terlalu besar membuat model tidak stabil, nilai terlalu kecil membuat training lambat.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ITU OVERFITTING</pattern>
+  <template>
+    Overfitting terjadi ketika model terlalu menghafal data latih sehingga performanya buruk pada data baru.
+    Ciri utamanya: akurasi train tinggi, akurasi test rendah.
+  </template>
+</category>
+
+<category>
+  <pattern>BAGAIMANA MENCEGAH OVERFITTING</pattern>
+  <template>
+    Teknik pencegahan meliputi: early stopping, regularisasi, dropout,
+    dan menambah ukuran dataset atau augmentasi data teks.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ISI DATASET ULASAN</pattern>
+  <template>
+    Dataset umumnya berisi: teks ulasan, rating bintang, tanggal ulasan, bahasa pengguna,
+    dan label sentimen yang ditambahkan selama proses anotasi.
+  </template>
+</category>
+
+<category>
+  <pattern>MENGAPA RATING TIDAK SELALU AKURAT UNTUK SENTIMEN</pattern>
+  <template>
+    Rating tidak selalu mencerminkan sentimen karena pengguna kadang memberi bintang rendah tetapi komentarnya positif,
+    atau memberi bintang tinggi tetapi mengeluhkan fitur tertentu.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ITU CLEANING DATA</pattern>
+  <template>
+    Cleaning data adalah proses menghapus elemen yang tidak relevan seperti emoji, URL, tanda baca,
+    huruf berulang, dan noise lain agar model lebih mudah memahami pola teks.
+  </template>
+</category>
+
+<category>
+  <pattern>MENGAPA PERLU NORMALISASI TEKS</pattern>
+  <template>
+    Normalisasi membantu mengubah kata tidak baku seperti "gak", "nggak", "ga" menjadi bentuk baku "tidak"
+    agar model lebih konsisten dalam memahami makna.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ITU STOPWORD</pattern>
+  <template>
+    Stopword adalah kata yang sering muncul namun tidak memiliki makna penting untuk analisis,
+    seperti "yang", "atau", "itu". Penghapusan stopword dipertimbangkan berdasarkan kebutuhan penelitian.
+  </template>
+</category>
+
 </aiml>
