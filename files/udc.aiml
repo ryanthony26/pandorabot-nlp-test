@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml>
+<category>
+  <pattern>HALO</pattern>
+  <template>
+    Halo! Saya asisten riset Anda untuk topik IndoBERT-Lite dan klasifikasi ulasan Roblox.
+    Siapa nama Anda? (Jawab dengan "nama saya [nama]")
+  </template>
+</category>
+
+<category>
+  <pattern>NAMA SAYA *</pattern>
+  <template>
+    Senang bertemu denganmu, <star/>. 
+    <set name="user_name"> <star/>,</set> coba tanyakan padaku tentang: dataset, preprocessing, model, training, evaluasi, atau implementasi.
+  </template>
+</category>
+
+<category>
+  <pattern>SIAPA AKU</pattern>
+  <template>
+    <condition name="user_name">
+      <li value="">Saya belum tahu nama Anda — beri tahu saya dengan "Nama saya [Nama]".</li>
+      <li><get name="user_name"/>, betul?</li>
+    </condition>
+  </template>
+</category>
+
+
+<category>
+  <pattern>JELASKAN PENELITIAN</pattern>
+  <template>
+    Penelitian ini menerapkan IndoBERT-Lite untuk mengklasifikasikan sentimen ulasan Roblox di Google Play Store.
+    Proses mencakup pengumpulan data, preprocessing, pelabelan, fine-tuning model, evaluasi, dan analisis.
+  </template>
+</category>
+
+<category>
+  <pattern>RINGKASAN PENELITIAN</pattern>
+  <template>
+    Ringkasan: (1) Ambil ulasan Roblox dari Google Play, (2) preprocessing teks, (3) pelabelan sentimen, (4) fine-tune IndoBERT-Lite, (5) evaluasi (accuracy, precision, recall, F1), (6) analisis kesalahan.
+  </template>
+</category>
+
+<category>
+  <pattern>SET TOPIC OVERVIEW</pattern>
+  <template>
+    Saya akan fokus pada overview. Tanyakan "RINGKASAN" jika ingin ringkasan singkat.
+    <set name="topic">overview</set>
+  </template>
+</category>
+
+<topic name="overview">
+  <category>
+    <pattern>RINGKASAN</pattern>
+    <template>
+      Overview: dataset, preprocessing, model (IndoBERT-Lite), training, evaluasi, dan pemanfaatan hasil untuk pengembang aplikasi.
+    </template>
+  </category>
+</topic>]
+
+<category>
+  <pattern>APA ITU INDOBERT-LITE</pattern>
+  <template>
+    IndoBERT-Lite adalah varian BERT yang lebih ringan untuk Bahasa Indonesia: parameter dikurangi untuk efisiensi komputasi namun tetap efektif di tugas klasifikasi teks.
+  </template>
+</category>
+
+<category>
+  <pattern>MENGAPA INDOBERT-LITE</pattern>
+  <template>
+    Keunggulan: ukuran model kecil, inference cepat, cocok untuk lingkungan dengan sumber daya terbatas, dan performa baik untuk Bahasa Indonesia.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ITU ROBLOX</pattern>
+  <template>
+    Roblox adalah platform permainan online yang memungkinkan pengguna membuat dan memainkan game. Banyak ulasan pengguna tersedia di Google Play Store.
+  </template>
+</category>
+
+<category>
+  <pattern>BAGAIMANA MENGUMPULKAN DATASET</pattern>
+  <template>
+    Dataset dapat diambil dari Google Play Store menggunakan scraper/pustaka resmi atau API. Simpan atribut penting: review_text, rating, date, dan metadata.
+  </template>
+</category>
+
+<category>
+  <pattern>LANGKAH SCRAPING</pattern>
+  <template>
+    Langkah: tentukan package id (mis. com.roblox.client), ambil ulasan, simpan ke CSV/JSON, hapus duplikat, dan lakukan sampling untuk pelabelan.
+  </template>
+</category>
+
+<category>
+  <pattern>BERAPA BANYAK DATA</pattern>
+  <template>
+    Ideal: beberapa ribu sampai puluhan ribu contoh. Minimal beberapa ribu dapat memberikan hasil yang layak untuk fine-tuning ringan.
+  </template>
+</category>
+
+<category>
+  <pattern>APA ITU PREPROCESSING</pattern>
+  <template>
+    Preprocessing meliputi: case folding, menghapus URL/HTML, menghapus/konversi emoji, tokenisasi, normalisasi slang, dan optionally stopword removal.
+  </template>
+</category>
+
+<category>
+  <pattern>CONTOH PREPROCESSING *</pattern>
+  <template>
+    Contoh preprocessing untuk "<star/>":
+    1) lowercase; 2) hapus URL dan mentions; 3) ganti emoji dengan token atau kata; 4) normalisasi 'gak'->'tidak'; 5) tokenisasi.
+  </template>
+</category>
+
+<category>
+  <pattern>BAGAIMANA MEMBERI LABEL</pattern>
+  <template>
+    Menggunakan Inset (Kamus lexicon Indonesia)
+  </template>
+</category>
+
+<category>
+  <pattern>DATASET ROBLOX</pattern>
+  <template><srai>DATASET</srai></template>
+</category>
+
+<category>
+  <pattern>DATASET</pattern>
+  <template>
+    Dataset: kolom utama = review_text, rating, tanggal, label_sentimen. Simpan sebagai CSV atau JSON.
+  </template>
+</category>
+
+<category>
+  <pattern>TERIMA KASIH</pattern>
+  <template>
+    <random>
+      <li>Sama-sama! Semoga membantu.</li>
+      <li>Senang bisa membantu — sukses dengan penelitiannya!</li>
+      <li>Terima kasih kembali — mau tanya lagi?</li>
+    </random>
+  </template>
+</category>
+
+<category>
+  <pattern>APAKAH BOLEH SCRAPE GOOGLE PLAY</pattern>
+  <template>
+    Scraping harus mematuhi Terms of Service. Jika ragu, gunakan API resmi atau dataset publik. Selalu hormati privasi pengguna.
+  </template>
+</category>
+
+<category>
+  <pattern>PERLUKAN Izin SCRAPE</pattern>
+  <template>
+    Periksa Terms of Service dan kebijakan Google Play. Jika memungkinkan, gunakan API resmi atau dataset yang dibagikan secara sah.
+  </template>
+</category>
+
+<category>
+  <pattern>?</pattern>
+  <template>
+    Saya tidak mengerti pertanyaan yang hanya berupa tanda tanya. Silakan ajukan pertanyaan lengkap terkait dataset, model, atau evaluasi.
+  </template>
+</category>
+
+<category>
+  <pattern>*</pattern>
+  <template>
+    Maaf, saya tidak memiliki jawaban pasti untuk itu. Coba tanyakan hal lain terkait:
+    dataset, preprocessing, IndoBERT-Lite, training, evaluasi, atau implementasi.
+  </template>
+</category>
+</aiml>
